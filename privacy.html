@@ -42,7 +42,8 @@
   .lede strong { color: var(--accent); font-weight: 500; }
   ul { margin: 0 0 15px; padding-left: 22px; }
   li { margin-bottom: 8px; }
-  table { width: 100%; border-collapse: collapse; margin: 6px 0 18px; font-size: .97rem; }
+  .table-wrap { overflow-x: auto; margin: 6px 0 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: .97rem; min-width: 520px; }
   th, td { text-align: left; vertical-align: top; padding: 9px 10px 9px 0; border-bottom: 1px solid var(--hairline); }
   th { color: var(--muted); font-weight: 500; font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; }
   td:first-child { white-space: nowrap; }
@@ -71,6 +72,7 @@
   </div>
 
   <h2>What leaves your device, and only when you say so</h2>
+  <div class="table-wrap">
   <table>
     <thead>
       <tr><th>What</th><th>What leaves</th><th>Where it goes</th></tr>
@@ -98,6 +100,7 @@
       </tr>
     </tbody>
   </table>
+  </div>
 
   <p>The sync is the only one of these that moves your tasks anywhere, and it
   does not move them anywhere unless you turn it on and choose where they go.
@@ -106,6 +109,7 @@
   the backup cannot be read by anyone, including us.</p>
 
   <h2>What the app asks the phone for, and why</h2>
+  <div class="table-wrap">
   <table>
     <thead>
       <tr><th>Permission</th><th>Why</th></tr>
@@ -121,6 +125,7 @@
       <tr><td>The calendar (iOS, Android)</td><td>To show the events of the day beside the tasks. The app reads them and never writes to your calendar.</td></tr>
     </tbody>
   </table>
+  </div>
 
   <p>Every one of these is asked for in the app, at the moment it is needed,
   and the app works without all of them.</p>
